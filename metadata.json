@@ -1,0 +1,12 @@
+{
+  "name": "MyFarmio",
+  "description": "Plataforma integral para la gestión de huertas urbanas y agrícolas. Control de siembras, tareas, inventario y finanzas con interfaz optimizada para dispositivos móviles.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "inventory_management",
+    "financial_tracking",
+    "weather_integration"
+  ]
+}
